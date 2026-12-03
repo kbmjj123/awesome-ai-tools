@@ -531,6 +531,7 @@ Submitting your AI tool is completely free. Once approved, you'll receive:
 - [Coursebox](https://coursebox.ai) - AI course generator from any content or topic. Free plan available.
 - [Synthesia](https://synthesia.io) - AI course creation with avatar video presenters. Free plan available.
 - [Teachable AI](https://teachable.com) - AI online course creator and hosting platform. Free plan available.
+- [Studio Cortex](https://studio-cortex.com) - AI course generator with lessons, quizzes, flashcards and an AI tutor. Free plan available.
 
 <!-- tools will be added here -->
 
