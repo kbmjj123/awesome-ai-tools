@@ -135,6 +135,7 @@ Submitting your AI tool is completely free. Once approved, you'll receive:
 ### Background Removal
 - [Remove.bg](https://remove.bg) - One-click AI background remover. Free for low-resolution output.
 - [Clipdrop](https://clipdrop.co) - AI background remover and image editing suite by Stability AI. Free tier available.
+- [Photo Tool Shed AI Background Remover](https://phototoolshed.com/background-remover/) - Free browser-based background removal with manual edge editing and transparent PNG export.
 - [PhotoRoom](https://photoroom.com) - AI background remover optimized for product photos. Free plan available.
 - [Erase.bg](https://erase.bg) - Free AI background remover, no signup required. Supports bulk removal.
 
