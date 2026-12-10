@@ -333,6 +333,8 @@ Submitting your AI tool is completely free. Once approved, you'll receive:
 
 <!-- tools will be added here -->
 
+- [Xiaochai AI](https://api.auditdogai.com) - Unified multi-model LLM API gateway for Claude Code, Cursor, Codex, and Cherry Studio with pay-as-you-go billing.
+
 ## Productivity
 
 > AI tools for meetings, PDF summarization, workflow automation, scheduling, and task management.
