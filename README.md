@@ -137,6 +137,7 @@ Submitting your AI tool is completely free. Once approved, you'll receive:
 - [Clipdrop](https://clipdrop.co) - AI background remover and image editing suite by Stability AI. Free tier available.
 - [PhotoRoom](https://photoroom.com) - AI background remover optimized for product photos. Free plan available.
 - [Erase.bg](https://erase.bg) - Free AI background remover, no signup required. Supports bulk removal.
+- [SharkFoto](https://sharkfoto.com) - Browser-based AI background removal and photo editing for product images.
 
 ### Logo & Branding
 - [Looka](https://looka.com) - AI logo generator with full brand kit. Free preview available.
