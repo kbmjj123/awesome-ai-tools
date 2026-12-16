@@ -631,6 +631,7 @@ Submitting your AI tool is completely free. Once approved, you'll receive:
 - [Outline](https://getoutline.com) - Open-source AI knowledge base and wiki. Free, self-hostable.
 - [Notion AI](https://notion.so/product/ai) - AI knowledge base with semantic search. Free trial available.
 - [Guru](https://getguru.com) - AI knowledge base and company wiki. Free plan available.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Free 15-language evidence-based medical knowledge base, clinical calculators, agent skills, and Remote MCP.
 - [Slite AI](https://slite.com) - AI knowledge base with smart search and Q&A. Free plan available.
 - [Coda AI](https://coda.io) - AI knowledge base and doc tool with automation. Free plan available.
 
