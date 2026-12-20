@@ -270,6 +270,7 @@ Submitting your AI tool is completely free. Once approved, you'll receive:
 ### Transcription
 - [Whisper](https://github.com/openai/whisper) - Open-source AI speech recognition by OpenAI. Free, runs locally.
 - [Otter.ai](https://otter.ai) - AI meeting and podcast transcription. Free plan available.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support.
 - [Descript](https://descript.com) - AI podcast transcription and audio editor combined.
 - [Riverside](https://riverside.fm) - AI podcast recording and transcription platform. Free tier available.
 
