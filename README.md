@@ -659,6 +659,7 @@ Submitting your AI tool is completely free. Once approved, you'll receive:
 - [AnythingLLM](https://anythingllm.com) - Open-source local RAG and knowledge base tool; supports multi-user mode. `#rag` `#local`
 - [PrivateGPT](https://privategpt.es) - 100% local AI Q&A over your documents; no data leaves your machine. `#privacy` `#rag`
 - [LocalAI](https://localai.io) - OpenAI API-compatible local inference server supporting multiple model backends. `#api` `#local`
+- [SealedIn MCP](https://sealedin.ai/mcp) - Privacy-focused MCP discovery without registration; uncensored and abliterated models, separately prepaid inference.
 - [Stable Diffusion WebUI](https://github.com/AUTOMATIC1111/stable-diffusion-webui) - The most popular open-source UI for AI image generation. `#image` `#generative`
 
 <!-- tools will be added here -->
