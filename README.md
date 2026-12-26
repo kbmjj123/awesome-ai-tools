@@ -526,6 +526,7 @@ Submitting your AI tool is completely free. Once approved, you'll receive:
 - [Speak](https://speak.com) - AI language tutor with real-time speaking practice. Free trial available.
 - [Langotalk](https://langotalk.org) - AI language conversation partner. Free plan available.
 - [Elsa Speak](https://elsaspeak.com) - AI English pronunciation and speaking coach. Free plan available.
+- [Lingo Arena](https://lingo-arena.com) - AI-assisted English, French, and Japanese practice with vocabulary, grammar, and real-time conversation correction.
 
 ### Course Creation
 - [Coursebox](https://coursebox.ai) - AI course generator from any content or topic. Free plan available.
