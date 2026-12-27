@@ -173,6 +173,7 @@ Submitting your AI tool is completely free. Once approved, you'll receive:
 - [Jasper](https://jasper.ai) - AI copywriting platform for marketing teams. Free trial available.
 - [Anyword](https://anyword.com) - AI copywriting tool with performance prediction scoring. Free trial available.
 - [Simplified](https://simplified.com) - AI copywriting and design tool combined. Free plan available.
+- [Sofia](https://www.sofia-post.com/en) - Writes social captions from photos and schedules approved posts through WhatsApp.
 
 ### Blog & SEO Content
 - [Koala](https://koala.sh) - AI blog post generator optimized for SEO. Free plan available.
