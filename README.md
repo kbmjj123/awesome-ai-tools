@@ -574,6 +574,7 @@ Submitting your AI tool is completely free. Once approved, you'll receive:
 
 ### Customer Support
 - [Tidio AI](https://tidio.com) - AI customer support chatbot and live chat. Free plan available.
+- [ChatPine](https://chatpine.com/skills) - Checks FAQ answers and adds live chat to websites.
 - [Crisp AI](https://crisp.chat) - AI customer support and chatbot platform. Free plan with 2 agents.
 - [Freshdesk AI](https://freshdesk.com) - AI customer support with auto-reply and ticketing. Free plan available.
 - [Botpress](https://botpress.com) - Open-source AI chatbot builder. Free, self-hostable.
